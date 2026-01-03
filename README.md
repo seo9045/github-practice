@@ -4,6 +4,9 @@
 ## Test
 Git status test line
 
+## Practice Log
+- PR flow practice by Seo
+
 
 
 
